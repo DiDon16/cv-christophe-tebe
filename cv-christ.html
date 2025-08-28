@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>CV - TEBE Christophe Dieu Donné</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;500&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background: #f5f7fa;
+      color: #333;
+    }
+
+    .cv-container {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      width: 210mm;
+      height: 297mm;
+      margin: auto;
+      background: #fff;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    /* Colonne gauche */
+    .left {
+      background: #0d1b2a;
+      color: #fff;
+      padding: 25px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between; /* occupe toute la hauteur */
+    }
+
+    .left h3 {
+      font-size: 15px;
+      text-transform: uppercase;
+      margin: 20px 0 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.3);
+      padding-bottom: 4px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+    }
+
+    .left ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      font-size: 13px;
+    }
+
+    .left ul li {
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      line-height: 1.5;
+    }
+
+    .left svg, .left span {
+      margin-right: 8px;
+      color: #6cb2ff;
+      flex-shrink: 0;
+    }
+
+    .skills strong {
+      display: block;
+      margin-top: 8px;
+      font-size: 13px;
+      color: #9fc1ff;
+    }
+    .skills span {
+      font-size: 12.5px;
+      color: #fff;
+    }
+
+    /* Colonne droite */
+    .right {
+      padding: 30px 35px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between; /* évite les blancs */
+    }
+
+    .header h1 {
+      font-size: 23px;
+      margin: 0;
+      color: #0d1b2a;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .description {
+      font-size: 13.5px;
+      color: #333;
+      margin-top: 12px;
+      line-height: 1.5;
+      padding: 12px 15px;
+      background: #e5eefc; /* léger fond bleu pour se démarquer */
+      border-left: 4px solid #6cb2ff;
+      border-radius: 4px;
+    }
+
+    .header h2 {
+      font-size: 14px;
+      font-weight: 500;
+      margin: 6px 0 18px;
+      color: #555;
+    }
+
+    .content-section {
+      margin-bottom: 18px;
+    }
+
+    .content-section h3 {
+      font-size: 15px;
+      color: #1b263b;
+      border-left: 3px solid #6cb2ff;
+      padding-left: 8px;
+      margin-bottom: 10px;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .job {
+      margin-bottom: 10px;
+    }
+
+    .job h4 {
+      font-size: 13.5px;
+      margin: 0;
+      color: #0d1b2a;
+      font-weight: 600;
+    }
+
+    .job span {
+      font-size: 12.5px;
+      color: #555;
+      display: block;
+    }
+
+    .job p, .job ul {
+      font-size: 12.5px;
+      margin: 5px 0 0;
+      line-height: 1.5;
+    }
+
+    .job ul {
+      padding-left: 18px;
+    }
+
+    /* Impression */
+    @media print {
+      body {
+        background: #fff;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      @page {
+        size: A4;
+        margin: 0;
+      }
+      .cv-container {
+        box-shadow: none;
+        margin: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <!-- Colonne gauche -->
+    <div class="left">
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li>✉️ christdonne33@gmail.com</li>
+          <li>📞 +229 01 44 16 23 15</li>
+          <li>📍 Ab-Calavi, Houèto</li>
+          <li>🔗 linkedin.com/in/tebe</li>
+        </ul>
+
+        <h3>Compétences Techniques</h3>
+        <div class="skills">
+          <strong>Langages & Dév :</strong>
+          <span>HTML/CSS, JS, Python, Java, C/C++, PHP (Laravel), SQL, Bash</span>
+
+          <strong>Réseaux :</strong>
+          <span>TCP/IP, Cisco Packet Tracer, Switch/Routeur/Pare-feu</span>
+
+          <strong>Cybersécurité :</strong>
+          <span>Scan vulnérabilités, IDS/IPS, Cryptographie, Supervision (Nagios)</span>
+
+          <strong>Outils :</strong>
+          <span>Wireshark, Nmap, Metasploit, Burp Suite, Recon-ng, BeEF...</span>
+        </div>
+
+        <h3>Soft skills</h3>
+        <ul>
+          <li>Travail en équipe & collaboration</li>
+          <li>Communication efficace</li>
+          <li>Apprentissage rapide & adaptabilité</li>
+          <li>Résilience & curiosité</li>
+          <li>Organisation et rigeur</li>
+        </ul>
+
+        <h3>Langues Parlées</h3>
+        <ul>
+          <li>Français</li>
+          <li>Anglais</li>
+          <li>Fon</li>
+          <li>Ifè</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Colonne droite -->
+    <div class="right">
+      <div>
+        <div class="header">
+          <h1>TEBE Christophe Dieu Donné</h1>
+          <h2>Étudiant en fin de Licence Sécurité Informatique (en instance de soutenance)</h2>
+          <p class="description">Étudiant en fin de licence en sécurité informatique, passionné par la protection des systèmes et des données. Je recherche un stage académique en cybersécurité, réseaux ou développement afin de mettre en pratique mes compétences techniques, renforcer mon expérience et contribuer à la sécurité et la performance des systèmes d’information.</p>
+        </div>
+
+        <div class="content-section">
+          <h3>Parcours Académique</h3>
+          <div class="job">
+            <h4>Licence Sécurité Informatique</h4>
+            <span>Depuis 2022 | IFRI - Université d’Abomey-Calavi, Bénin</span>
+          </div>
+          <div class="job">
+            <h4>Baccalauréat série C</h4>
+            <span>2021 | CS Les Premiers, Togba, Bénin</span>
+          </div>
+        </div>
+
+        <div class="content-section">
+          <h3>Expériences & Projets</h3>
+          <div class="job">
+            <h4>Stage Développement</h4>
+            <span>2024 | H-KIM, Ab-Calavi</span>
+            <ul>
+              <li>API REST sécurisée (authentification, rôles, tokens JWT, email).</li>
+              <li>Rédaction de cahier de charge et développement de dashboard admin.</li>
+              <li>Participation à divers projets de développement interne.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <h4>Application gestion des patients</h4>
+            <span>TP L3</span>
+            <p>Application web avec authentification forte (2FA OTP, politique de mots passe).</p>
+          </div>
+          <div class="job">
+            <h4>Projets réseaux & cybersécurité</h4>
+            <span>IFRI, Ab-Calavi</span>
+            <ul>
+              <li>IDS Snort, pare-feu pfSense.</li>
+              <li>Supervision serveurs (Nagios, NtopNG).</li>
+              <li>Configuration DHCP, DNS, Radius, FTP, Samba...</li>
+              <li>Administration Linux & Windows Server.</li>
+            </ul>
+          </div>
+          <div class="job">
+            <h4>Projets personnels</h4>
+            <ul>
+              <li>Scripts Python (sniffer réseau, scanner de ports).</li>
+              <li>Programme de gestion des notes d'étudiants en Langage C.</li>
+              <li>Projets Laravel (CRUD complets, API sécurisées).</li>
+              <li>CTFs & challenges cybersécurité (TryHackMe, HTB, picoCTF...)</li>
+            </ul>
+          </div>
+          <div class="job">
+            <h4>Certifications</h4>
+            <ul>
+              <li>Introduction à la Cybersécurité – Cisco NetAcad</li>
+              <li>Notions de base sur les réseaux – Cisco NetAcad</li>
+              <li>Ethical Hacker – Cisco NetAcad</li>
+              <li>Networking Devices & Initial Config – Cisco NetAcad</li>
+              <li>Cours intensifs d’anglais – Happy Science, Abomey-Calavi</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
